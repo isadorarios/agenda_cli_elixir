@@ -1,0 +1,5 @@
+/_build/
+/deps/
+/contacts.json
+*.ez
+erl_crash.dump

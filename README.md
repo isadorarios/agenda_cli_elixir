@@ -1,21 +1,17 @@
-# AgendaCli
+# Agenda CLI - Elixir
 
-**TODO: Add description**
+Este projeto é uma aplicação de linha de comando (CLI) desenvolvida em Elixir para gerenciamento de contatos. O trabalho foca na aplicação de conceitos de Programação Funcional, como imutabilidade, funções puras e recursão de cauda.
 
-## Installation
+## 🚀 Requisitos do Projeto
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `agenda_cli` to your list of dependencies in `mix.exs`:
+- **Organização Modular**: Separado em `AgendaCli` (UI/Loop), `AgendaCli.Contacts` (Lógica) e `AgendaCli.Store` (Persistência).
+- **Persistência**: Armazenamento automático em arquivo `contacts.json`.
+- **Recursão de Cauda**: Loop principal implementado sem o uso de bibliotecas externas de repetição.
+- **Serialização**: Utilização da biblioteca `Jason`.
 
-```elixir
-def deps do
-  [
-    {:agenda_cli, "~> 0.1.0"}
-  ]
-end
-```
+## 🛠️ Instalação e Execução
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/agenda_cli>.
-
+### 1. Instalar dependências
+Certifique-se de ter o Elixir instalado em seu sistema. No diretório do projeto, execute:
+```bash
+mix deps.get
